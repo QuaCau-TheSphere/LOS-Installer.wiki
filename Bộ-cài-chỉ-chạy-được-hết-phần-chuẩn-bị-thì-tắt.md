@@ -1,4 +1,4 @@
-Một số máy sau khi cài tới đây thậm chí vẫn còn bị xem là có malware và thoát chương trình giữa chừng. Nếu điều đó xảy ra, hãy tạm ngừng chạy các chương trình quét virus. Với Windows Security có sẵn trên máy, ở mục *Virus & threat protection settings*, chọn *Manage settings*:  
+Một số máy sau khi cài tới đây thậm chí vẫn còn bị xem là có malware và thoát chương trình giữa chừng. Nếu điều đó xảy ra, hãy **tạm ngừng các chương trình quét virus**. Với Windows Security có sẵn trên máy, ở mục *Virus & threat protection settings*, chọn *Manage settings*:  
 ![](https://i.imgur.com/yrwjMLLm.png) 
 
 Tắt *Real-time protection* như trong hình:  
@@ -6,7 +6,7 @@ Tắt *Real-time protection* như trong hình:
 
 Và thử chạy lại.
 
-Nếu vẫn không được, bạn giải nén bộ cài bằng cách bấm chuột phải vào bộ cài, chọn WinRar (hoặc 7zip), chọn *Extract to Land_of_Spheres*:  
+Nếu vẫn không được, bạn **giải nén bộ cài** bằng cách bấm chuột phải vào bộ cài, chọn *WinRar* (hoặc *7zip*), chọn *Extract to Land_of_Spheres*:  
 ![](https://i.imgur.com/vtj27x6m.png) 
 
 Bạn sẽ thấy trong folder mới được tạo có một bộ cài nữa tên là *Main Installer.exe*. Tiếp tục giải nén nó:
