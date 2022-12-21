@@ -1,5 +1,3 @@
-Bộ cài `Land_of_Sphere.exe` sẽ giúp bạn tiếp cận dữ liệu trong Quả Cầu nhanh chóng hơn. Hãy tải nó ở dưới. 
-
 Theo quy định của Microsoft, các phần mềm khi cài đặt cần phải có một chứng chỉ ký mã hoá ([code signing certificate](https://www.youtube.com/watch?v=K98SSsKfcNs)). Hiện nay bọn mình chưa có tiền để mua chứng chỉ này, nên Windows sẽ rất gắt gao trong việc sử dụng nó. 
 
 Một số trình duyệt khi bấm vào sẽ hiện thông báo này:
