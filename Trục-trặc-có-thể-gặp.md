@@ -1,0 +1,1 @@
+[2. Bộ cài báo tôi chưa cài winget · QuaCau-TheSphere/LOS-Installer Wiki](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/2.-B%E1%BB%99-c%C3%A0i-b%C3%A1o-t%C3%B4i-ch%C6%B0a-c%C3%A0i-winget "2. Bộ cài báo tôi chưa cài winget · QuaCau-TheSphere/LOS-Installer Wiki")
