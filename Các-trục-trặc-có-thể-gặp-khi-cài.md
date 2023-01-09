@@ -1,10 +1,4 @@
-[1. Tôi không tải được bộ cài](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/1.-T%C3%B4i-kh%C3%B4ng-t%E1%BA%A3i-%C4%91%C6%B0%E1%BB%A3c-b%E1%BB%99-c%C3%A0i "1. Tôi không tải được bộ cài · QuaCau-TheSphere/LOS-Installer Wiki")
 
-[2. Bộ cài báo tôi chưa cài winget](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/2.-B%E1%BB%99-c%C3%A0i-b%C3%A1o-t%C3%B4i-ch%C6%B0a-c%C3%A0i-winget "2. Bộ cài báo tôi chưa cài winget · QuaCau-TheSphere/LOS-Installer Wiki")
-
-[3. Bộ cài chỉ chạy được hết phần chuẩn bị thì không làm gì nữa](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/3.-B%E1%BB%99-c%C3%A0i-ch%E1%BB%89-ch%E1%BA%A1y-%C4%91%C6%B0%E1%BB%A3c-h%E1%BA%BFt-ph%E1%BA%A7n-chu%E1%BA%A9n-b%E1%BB%8B-th%C3%AC-kh%C3%B4ng-l%C3%A0m-g%C3%AC-n%E1%BB%AFa "3. Bộ cài chỉ chạy được hết phần chuẩn bị thì không làm gì nữa · QuaCau-TheSphere/LOS-Installer Wiki")
-
-[Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/T%C3%B4i-%C4%91%C3%A3-th%E1%BB%AD-m%E1%BB%8Di-c%C3%A1ch-nh%C6%B0ng-%C4%91%E1%BB%81u-kh%C3%B4ng-th%E1%BB%83-b%E1%BA%ADt-%C4%91%C6%B0%E1%BB%A3c-m%C3%A0n-h%C3%ACnh-c%C3%A0i-%C4%91%E1%BA%B7t "Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt · QuaCau-TheSphere/LOS-Installer Wiki")
 
 # Tôi không tải được bộ cài
 Theo quy định của Microsoft, các phần mềm khi cài đặt cần phải có một chứng chỉ ký mã hoá ([code signing certificate](https://www.youtube.com/watch?v=K98SSsKfcNs)). Hiện nay bọn mình chưa có tiền để mua chứng chỉ này, nên Windows sẽ rất gắt gao trong việc sử dụng nó. 
@@ -59,3 +53,11 @@ Bấm đúp vào icon của Windows Security trên thanh taskbar:
 
 Tắt *Real-time protection* như trong hình:  
 ![](https://i.imgur.com/FszcWF6m.png) 
+
+# Bộ cài báo tôi chưa cài winget
+Bộ cài sử dụng [Windows Package Manager](https://xuanthulab.net/su-dung-winget-tai-va-cai-dat-ung-dung-tren-windows.html "Sử dụng winget tải và cài đặt ứng dụng trên Windows") (hay còn gọi là winget) để cài các phần mềm khác. Một số phiên bản Windows cũ sẽ không có nó. Hãy cập nhật [App Installer](https://apps.microsoft.com/store/detail/tr%C3%ACnh-c%C3%A0i-%C4%91%E1%BA%B7t-%E1%BB%A9ng-d%E1%BB%A5ng/9NBLGGH4NNS1) và thử lại.
+
+Với winget bạn có thể cài nhiều phần mềm cùng lúc. Điều này sẽ tiện lợi nếu bạn phải dùng một máy khác (đổi máy, mượn máy khác) mà cần sử dụng phần mềm của mình.
+
+
+Xem thêm: [Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/T%C3%B4i-%C4%91%C3%A3-th%E1%BB%AD-m%E1%BB%8Di-c%C3%A1ch-nh%C6%B0ng-%C4%91%E1%BB%81u-kh%C3%B4ng-th%E1%BB%83-b%E1%BA%ADt-%C4%91%C6%B0%E1%BB%A3c-m%C3%A0n-h%C3%ACnh-c%C3%A0i-%C4%91%E1%BA%B7t "Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt · QuaCau-TheSphere/LOS-Installer Wiki")
