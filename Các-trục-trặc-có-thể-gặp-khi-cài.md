@@ -15,13 +15,13 @@ Trình duyệt sẽ rất cố gắng để không cho bạn tải xuống, bằ
 Bạn có thể phụ bọn mình báo cho Microsoft biết đây là file an toàn bằng cách bấm *Report this app as safe* ở dòng ở giữa:  
 ![](https://i.imgur.com/3qAR3KQm.png) 
 
+# Windows không cho tôi chạy bộ cài
 Sau khi tải về bạn hãy bật file lên. Windows vẫn sẽ tiếp tục hỏi bạn tiếp:  
 ![](https://i.imgur.com/gWyTfdbm.png) 
 
 Bấm vào *More info* để thấy được nút *Run anyway*:  
 ![](https://i.imgur.com/SAzsiVXm.png) 
 
-# Windows không cho tôi chạy bộ cài
 Sau khi hết Windows Defender Smartscreen hỏi thì sẽ đến User Account Control hỏi:  
 ![](https://i.imgur.com/SPwOzSH.png)
 
