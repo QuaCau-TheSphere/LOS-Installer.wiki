@@ -16,3 +16,6 @@ Tại lệnh thứ 5, thay `D:\` bằng đường dẫn bạn muốn lưu dữ l
 
 # 3. Thiết lập cho kho dữ liệu
 Tải và copy hết tất cả những [file này](https://github.com/QuaCau-TheSphere/LOS-Installer/tree/main/Setup/SFX/B%E1%BB%99%20c%C3%A0i%20ch%C3%ADnh/Resources/.obsidian) vào thư mục `.obsidian` tại nơi cài.
+
+# 4. Mở bản đồ
+Khi mở vault xem file `== Bản đồ dành cho người mới ==` trước.
