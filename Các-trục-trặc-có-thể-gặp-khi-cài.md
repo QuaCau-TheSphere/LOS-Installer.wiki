@@ -59,5 +59,6 @@ Bộ cài sử dụng [Windows Package Manager](https://xuanthulab.net/su-dung-w
 
 Với winget bạn có thể cài nhiều phần mềm cùng lúc. Điều này sẽ tiện lợi nếu bạn phải dùng một máy khác (đổi máy, mượn máy khác) mà cần sử dụng phần mềm của mình.
 
+---
 
 Xem thêm: [Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt](https://github.com/QuaCau-TheSphere/LOS-Installer/wiki/T%C3%B4i-%C4%91%C3%A3-th%E1%BB%AD-m%E1%BB%8Di-c%C3%A1ch-nh%C6%B0ng-%C4%91%E1%BB%81u-kh%C3%B4ng-th%E1%BB%83-b%E1%BA%ADt-%C4%91%C6%B0%E1%BB%A3c-m%C3%A0n-h%C3%ACnh-c%C3%A0i-%C4%91%E1%BA%B7t "Tôi đã thử mọi cách nhưng đều không thể bật được màn hình cài đặt · QuaCau-TheSphere/LOS-Installer Wiki")
