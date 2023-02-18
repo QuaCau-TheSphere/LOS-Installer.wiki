@@ -8,11 +8,13 @@ git config --global core.quotePath false
 git config --global core.longpaths true
 git config --global core.autocrlf true
 git config --global core.safecrlf false
+```
 
+Ở lệnh tiếp theo, thay `D:\` bằng đường dẫn bạn muốn lưu dữ liệu vào (VD: `D:\folder A\folder B\`). Lưu ý cần có dấu `\` ở sau cùng để đường dẫn hoàn chỉnh có dạng `D:\folder A\folder B\Obsidian và Git cho quản lý dự án`. Máy Mac dùng `/` thay cho `\`.
+```
 git clone https://github.com/QuaCau-TheSphere/LandofSpheres "D:\Land of Spheres"
 git config --global --add safe.directory *
 ```
-Tại lệnh thứ 5, thay `D:\` bằng đường dẫn bạn muốn lưu dữ liệu vào (VD: `D:\folder A\folder B\`). Lưu ý cần có dấu `\` ở sau cùng để đường dẫn hoàn chỉnh có dạng `D:\folder A\folder B\Land of Spheres`. Máy Mac dùng `/` thay cho `\`.
 
 # 3. Thiết lập cho kho dữ liệu
 Tải và copy hết tất cả những [file này](https://github.com/QuaCau-TheSphere/LOS-Installer/tree/main/Setup/SFX/B%E1%BB%99%20c%C3%A0i%20ch%C3%ADnh/Resources/.obsidian) vào thư mục `.obsidian` tại nơi cài.
